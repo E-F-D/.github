@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="EdgeForgeDev" width="120"/>
+</p>
+
 # EdgeForgeDev
 
 > **DevOps + IA locale RGPD pour PME françaises** · Auto-hébergeable · Open Source AGPL-3.0
